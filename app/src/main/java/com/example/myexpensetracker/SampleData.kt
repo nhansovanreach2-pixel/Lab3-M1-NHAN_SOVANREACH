@@ -1,9 +1,39 @@
 package com.example.myexpensetracker
 
+import java.time.LocalDate
+import java.util.UUID
+
 val sampleExpenses = listOf(
-    Expense(1, 12.5, "USD", "Food", "2026-11-01", "Lunch"),
-    Expense(2, 25.0, "USD", "Transport", "2026-11-02", null),
-    Expense(3, 40.0, "USD", "Shopping", "2026-11-03", "T-shirt"),
-    Expense(4, 8.0, "USD", "Food", "2026-11-04", "Snack"),
-    Expense(5, 15.0, "USD", "Entertainment", "2026-11-05", "Movie")
+    Expense(
+        id = UUID.randomUUID().toString(),
+        amount = 12.5,
+        currency = "USD",
+        category = "Food",
+        date = LocalDate.of(2026, 11, 1),
+        remark = "Lunch at university canteen"
+    ),
+    Expense(
+        id = UUID.randomUUID().toString(),
+        amount = 20000.0,
+        currency = "KHR",
+        category = "Transport",
+        date = LocalDate.of(2026, 11, 2),
+        remark = "PassApp ride to RUPP"
+    ),
+    Expense(
+        id = UUID.randomUUID().toString(),
+        amount = 5.0,
+        currency = "USD",
+        category = "Shopping",
+        date = LocalDate.of(2026, 11, 3),
+        remark = "Notebook and pens"
+    ),
+    Expense(
+        id = UUID.randomUUID().toString(),
+        amount = 60000.0,
+        currency = "KHR",
+        category = "Bills",
+        date = LocalDate.of(2026, 11, 4),
+        remark = "Monthly internet top-up"
+    )
 )

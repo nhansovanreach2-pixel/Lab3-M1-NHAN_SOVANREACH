@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">កម្មវិធីគ្រប់គ្រងចំណាយ</string>
+    <string name="monthly_total">ចំណាយសរុបខែនេះ</string>
+    <string name="spending_category">ចំណាយតាមប្រភេទ</string>
+    <string name="recent_expenses">ចំណាយថ្មីៗ</string>
+    <string name="no_expenses">មិនទាន់មានចំណាយទេ</string>
+    <string name="undo">ត្រឡប់វិញ</string>
+    <string name="add_expense">បន្ថែមចំណាយ</string>
+    <string name="edit_expense">កែប្រែចំណាយ</string>
+    <string name="expense_detail">ព័ត៌មានលម្អិតចំណាយ</string>
+    <string name="delete">លុប</string>
+    <string name="edit">កែប្រែ</string>
+    <string name="save">រក្សាទុក</string>
+    <string name="cancel">បោះបង់</string>
+    <string name="confirm">បញ្ជាក់</string>
+    <string name="discard">បោះបង់</string>
+    <string name="keep_editing">បន្តកែប្រែ</string>
+    <string name="all_categories">ទាំងអស់</string>
+    <string name="amount">ចំនួនទឹកប្រាក់</string>
+    <string name="currency">រូបិយប័ណ្ណ</string>
+    <string name="category">ប្រភេទ</string>
+    <string name="date">កាលបរិច្ឆេទ</string>
+    <string name="remark">កំណត់ចំណាំ</string>
+    <string name="remark_optional">កំណត់ចំណាំ (ស្រេចចិត្ត)</string>
+    <string name="expense_saved">បានរក្សាទុកចំណាយ</string>
+    <string name="expense_deleted">បានលុបចំណាយ</string>
+    <string name="expense_not_found">រកមិនឃើញចំណាយនេះទេ</string>
+    <string name="discard_changes_title">បោះបង់ការកែប្រែ?</string>
+    <string name="discard_changes_msg">អ្នកមានការកែប្រែដែលមិនទាន់បានរក្សាទុក។ តើអ្នកពិតជាចង់បោះបង់មែនទេ?</string>
+    <string name="delete_expense_title">លុបចំណាយ?</string>
+    <string name="delete_expense_msg">តើអ្នកពិតជាចង់លុបចំណាយនេះមែនទេ?</string>
+    <string name="err_amount">បញ្ចូលចំនួនទឹកប្រាក់លើសពី 0</string>
+    <string name="err_category">ជ្រើសរើសប្រភេទចំណាយ</string>
+    <string name="err_remark">ប្រើ 60 តួអក្សរ ឬតិចជាងនេះ</string>
+</resources>
